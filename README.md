@@ -133,6 +133,7 @@ A knowledge base comprising **Software Supply Chain Security** initiatives, stan
 * [Sonatype OSS Index](https://ossindex.sonatype.org/)
 * [Snyk Vulnerability DB](https://security.snyk.io/vuln)
 * [Open Source Insights](https://deps.dev/) - Open Source Insights is a service developed and hosted by Google to help developers better understand the structure, construction, and security of open source software packages.
+* [Vulert](vulert.com) - Vulert's vulnerability database lists recent security issues found in open-source packages for languages like PHP, Java, Python, Node.js, and others. 
 * [VulnerableCode](https://public.vulnerablecode.io/) - VulnerableCode provides an open database of software packages that are affected by known security vulnerabilities.
 
 #### EPSS
