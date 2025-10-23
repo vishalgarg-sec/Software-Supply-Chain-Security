@@ -406,6 +406,7 @@ None
 * [TestifySec](https://www.testifysec.com/)
 * [Venafi](https://venafi.com/)
 * [Xygeni](https://xygeni.io/)
+* [Plexicus](https://www.plexicus.ai/aspm-application-security-posture-management/)
 
 ## Miscellaneous / Unsorted
 * [SRE Books from Google](https://sre.google/books/)
