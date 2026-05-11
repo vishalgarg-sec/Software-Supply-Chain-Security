@@ -154,6 +154,7 @@ A knowledge base comprising **Software Supply Chain Security** initiatives, stan
 
 #### KEV
 * [CISA Known Exploited Vulnerabilities Catalog (KEV)](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
+* [CISA KEV / BOD 22-01 Deadline Planner](https://kev-deadline-planner.vercel.app/) - Unofficial browser-only planner for matching pasted CVEs against the CISA KEV catalog and exporting Markdown, CSV, or ICS remediation queues. [[GitHub](https://github.com/Turner-Levey/kev-deadline-planner)]
 
 ## Software Identification
 * [Common Platform Enumeration (CPE)](https://csrc.nist.gov/pubs/ir/7697/final)
