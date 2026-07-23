@@ -38,6 +38,7 @@ A knowledge base comprising **Software Supply Chain Security** initiatives, stan
 * [NIST SP 800-161 Rev.1: Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations](https://csrc.nist.gov/pubs/sp/800/161/r1/final), May 2022
 
 ### Open Worldwide Application Security Project ([OWASP](https://owasp.org/))
+* [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory and Kubernetes, with proof of exploitation and a local privacy gateway.
 * [OWASP Software Component Verification Standard](https://owasp.org/www-project-software-component-verification-standard/)
 * [OWASP Top 10 CI/CD Security Risks](https://owasp.org/www-project-top-10-ci-cd-security-risks/)
 * [OWASP CycloneDX](https://owasp.org/www-project-cyclonedx/)
