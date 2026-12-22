@@ -207,6 +207,7 @@ A knowledge base comprising **Software Supply Chain Security** initiatives, stan
 * [Aqua Chain-bench](https://github.com/aquasecurity/chain-bench/tree/main)
 * [SBOM Benchmark](https://sbombenchmark.dev/)
 * [sbomqs: Quality metrics for SBOMs](https://github.com/interlynk-io/sbomqs)
+* [Vestige](https://github.com/samvallad33/vestige) - Local-first Rust control plane and offline in-toto Statement v1 DSSE verifier for proof-carrying pull requests, paired with Sigstore-attested releases and CycloneDX SBOMs. Also ships a reusable GitHub Action at [samvallad33/proof-carrying-pr-action](https://github.com/samvallad33/proof-carrying-pr-action).
 
 ## Software Supply Chain Security in the Cloud
 #### AWS
